@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<!-- 
+I've essentially taken what I've done for the header and footer of the home page and placed it here.
+Otherwise the rest of this page has been made from scratch.
+-->
+
+<head>
+    <title>Destinations</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/new_style.css">
+</head>
+
+<body>
+    <header class="mb-auto site-header">
+        <a href="../pages/home.html" class="d-flex align-items-center link-body-emphasis text-decoration-none">
+            <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+                <use xlink:href="#bootstrap"></use>
+            </svg>
+            <span class="fs-4">Michigan</span>
+        </a>
+        <ul class="nav nav-pills justify-content-center">
+            <li class="nav-item">
+                <a href="../pages/home.html" class="nav-link active" aria-current="page">Home</a>
+            </li>
+            <li class="nav-item"><a href="../pages/destinations.html" class="nav-link">Destinations</a></li>
+            <li class="nav-item"><a href="../pages/about.html" class="nav-link">About</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <!-- In order to attempt to reach the require number of pages, most of the
+         pages will be these locations listed. -->
+        <h1><strong>Primary Destinations</strong></h1>
+        <br>
+        <h2>Mackinac City and Mackinaw Island</h2>
+        <img src="../pictures/mackinac_island.jpg" alt="" width="250" height="150">
+        <p>
+            When it comes to places of history within the state of Michigan, Mackinac City and Mackinaw Island
+            are one of the primary examples of it!
+        </p>
+        <a class="link-button" href="../pages/mackinac.html">More Details</a>
+        <br><br>
+        <!-- I plan to have each of the destinations listed to have their own seperate page. -->
+        <h2>Lansing</h2>
+        <img src="../pictures/lansing.jpg" alt="" width="250" height="150">
+        <p>
+            Lansing is the capital of Michigan, and there you will see just what this city has to offer!
+        </p>
+        <a class="link-button" href="../pages/lansing.html">More Details</a>
+        <br><br>
+        <h2>Detroit</h2>
+        <img src="../pictures/detroit.jpg" alt="" width="250" height="150">
+        <p>
+            See what has evolved from what was considered the core pillars of the industrial revolution!
+        </p>
+        <a class="link-button" href="../pages/detroit.html">More Details</a>
+        <br><br>
+        <h1><strong>Secondary Destinations</strong></h1>
+        <br>
+        <h2>Grand Rapids</h2>
+        <img src="../pictures/grand_rapids.jpg" alt="" width="250" height="150">
+        <p>
+            Witness one of many comercial hubs in Michigan!
+        </p>
+        <a class="link-button" href="../pages/grand_rapids.html">More Details</a>
+        <br><br>
+        <h2>Ann Arbor</h2>
+        <img src="../pictures/ann_arbor.jpg" alt="" width="250" height="150">
+        <p>
+            See a city that is becoming a formidable research hub!
+        </p>
+        <a class="link-button" href="../pages/ann_arbor.html">More Details</a>
+        <br><br>
+        <h1><strong>Some Recurring History between Michigan's Cities</strong></h1>
+        <p>
+            Here is a list of some things that are mostly in common within the
+            cities of Michigan.
+        <dl>
+            <dt><strong>The Automotive Industry</strong></dt>
+            <dd>
+                When it comes to the 19th and 20th centuries, most of these
+                cities would serve as industrial hubs for the growing industry
+                at that time. Now their significance is either reduced or outright
+                gone.
+            </dd>
+            <dt><strong>The Fur Trade</strong></dt>
+            <dd>
+                During the colonial era, a good portion of the modern cities today
+                served as trading posts for the booming fur trade. Since the climate
+                and terrain is an excellent habbitat for animals like beavers and
+                deer, the primary start-up for most of these cities would be in
+                thanks to the fur trade for both the French and British.
+            </dd>
+        </dl>
+        </p>
+        <br><br>
+        <h1><strong>Extra Details on the Cities Listed</strong></h1>
+        <table>
+            <caption>Here is some of the more niche details on each city.</caption>
+            <tr>
+                <th> </th>
+                <th>Mackinaw/Mackinac</th>
+                <th>Lansing</th>
+                <th>Detroit</th>
+                <th>Grand Rapids</th>
+                <th>Ann Arbor</th>
+            </tr>
+            <tr>
+                <th>Size per sq mi</th>
+                <th>
+                    City: 7.66 sq mi<br>Island: 4.35 sq mi
+                </th>
+                <th>39.78 sq mi</th>
+                <th>142.89 sq mi</th>
+                <th>45.63 sq mi</th>
+                <th>29.09 sq mi</th>
+            </tr>
+            <tr>
+                <th>Population (2020)</th>
+                <th>City: 846<br>Island: 583</th>
+                <th>112,644</th>
+                <th>639,111</th>
+                <th>197,917</th>
+                <th>123,851</th>
+            </tr>
+            <tr>
+                <th>Population Density</th>
+                <th>City: 245.93/sq mi<br>Island: 134.02/sq mi</th>
+                <th>2,877.7/sq mi</th>
+                <th>4,606.8/sq mi</th>
+                <th>4,442.5/sq mi</th>
+                <th>4,388.2/sq mi</th>
+            </tr>
+            <tr>
+                <th>Year Settled/Founded</th>
+                <th>City: 1673<br>Island: 1779</th>
+                <th>1835</th>
+                <th>1701</th>
+                <th>1826</th>
+                <th>1824</th>
+            </tr>
+        </table>
+    </main>
+
+    <footer class="mb-auto">
+        <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+            <li class="nav-item">
+                <a href="../pages/home.html" class="nav-link px-2 text-body-secondary">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href="../pages/destinations.html" class="nav-link px-2 text-body-secondary">Destinations</a>
+            </li>
+            <li class="nav-item">
+                <a href="../pages/about.html" class="nav-link px-2 text-body-secondary">About</a>
+            </li>
+        </ul>
+        <p class="text-center text-body-secondary">&copy; 2026 Michigan Touring, LLC</p>
+    </footer>
+</body>
+
+</html>
