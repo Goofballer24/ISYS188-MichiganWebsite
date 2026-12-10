@@ -1,0 +1,116 @@
+/* Primary Content */
+html {
+    align-content: center;
+}
+
+body {
+    background-color: darkgray;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-shadow: 2px 2px 3px rgba(0, 0, 0, .5);
+}
+
+main {
+    align-content: center;
+    margin: 25px;
+}
+
+footer {
+    background-color: white;
+    border-radius: 10px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+header {
+    margin-bottom: 10px;
+    margin-top: 25px;
+}
+
+img {
+    border: 3px solid black;
+    flex-wrap: wrap;
+}
+
+p {
+    font-size: 14pt;
+}
+
+h3 {
+    margin-top: 25px;
+}
+
+table,
+tr,
+th {
+    align-content: center;
+    padding: 5px;
+    border: 3px solid black;
+}
+
+/* Classes */
+@media (min-width:768px) {
+    .site-header {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+    }
+
+    .site-header>a {
+        justify-self: start;
+    }
+}
+
+.form-control-dark {
+    border-color: var(--bs-gray);
+}
+
+.form-control-dark:focus {
+    border-color: #fff;
+    box-shadow: 0 0 0 .25rem rgba(255, 255, 255, .25);
+}
+
+.text-small {
+    font-size: 85%;
+}
+
+.dropdown-toggle:not(:focus) {
+    outline: 0;
+}
+
+.nav-item {
+    color: white;
+}
+
+.mt-auto {
+    color: white;
+}
+
+.cover-container {
+    max-width: none;
+}
+
+.lead {
+    margin-bottom: 50px;
+}
+
+.fs-4 {
+    background-color: white;
+    border-radius: 15px;
+    padding: 8px;
+}
+
+.destin-button {
+    font-size: 15pt;
+    border: 5px solid black;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.link-button {
+    background-color: white;
+    padding: 5px;
+    margin-bottom: 25px;
+    font-size: 15pt;
+    border: 3px solid black;
+    border-radius: 8px;
+}
